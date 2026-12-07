@@ -487,3 +487,17 @@ html { scrollbar-color: var(--ink-soft) var(--card); }
 .legal h2 { font: 700 2rem/1 var(--display); margin-top: 2.5rem; padding-top: 0.6rem; border-top: 2px solid var(--ink); }
 .legal p, .legal li { margin-top: 0.9rem; color: var(--ink-soft); }
 .legal ul { padding-inline-start: 1.25rem; }
+
+/* ---------- logo: the company's own mark, on a white plate so the red reads on red ---------- */
+.brand:has(.brand-logo) {
+  background: #fff; border-radius: 6px; padding: 0.35rem 0.75rem;
+  box-shadow: 0 4px 14px rgba(23, 21, 18, 0.28);
+}
+.brand-logo { display: block; height: 4.4rem; width: auto; }
+.site-foot .brand-logo { height: 3rem; }
+.legal-head .brand-logo { height: 2.9rem; }
+@media (max-width: 600px) {
+  .brand:has(.brand-logo) { padding: 0.25rem 0.5rem; }
+  .brand-logo { height: 2.6rem; }
+  .site-foot .brand-logo { height: 2.5rem; }
+}

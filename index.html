@@ -35,6 +35,10 @@
     <symbol id="i-flip" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
       <path d="M4 12a8 8 0 0 1 13.7-5.6M20 12a8 8 0 0 1-13.7 5.6M18 2.8v3.9h-3.9M6 21.2v-3.9h3.9"/>
     </symbol>
+    <symbol id="i-chev-r" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square"><path d="M9 5l7 7-7 7"/></symbol>
+    <symbol id="i-chev-l" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square"><path d="M15 5l-7 7 7 7"/></symbol>
+    <symbol id="i-pause" viewBox="0 0 24 24" fill="currentColor"><rect x="6.5" y="5" width="4" height="14"/><rect x="13.5" y="5" width="4" height="14"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l12-7.5z"/></symbol>
     <symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
       <circle cx="12" cy="12" r="8.5"/><path d="M12 7v5.2l3.4 2"/>
     </symbol>
@@ -214,18 +218,34 @@
         <li>מעבדה מוסמכת<small>מטעם מכון התקנים</small></li>
       </ul>
     </div>
-    <div class="cert-docs">
-      <h3 class="cert-docs-title">תעודות והסמכות</h3>
-      <ul>
-        <li><a href="assets/documents/extinguisher-maintainer-certificate.webp" target="_blank" rel="noopener">
+    <div class="cert-docs gal" role="region" aria-roledescription="גלריה" aria-labelledby="docs-title">
+      <div class="gal-head">
+        <h3 class="cert-docs-title" id="docs-title">תעודות והסמכות</h3>
+        <div class="gal-ctrl">
+          <button class="gal-btn" type="button" data-go="-1" aria-label="התעודה הקודמת"><svg aria-hidden="true"><use href="#i-chev-r"/></svg></button>
+          <button class="gal-btn gal-play" type="button" aria-label="עצירת הגלילה האוטומטית" aria-pressed="false"><svg class="ico-pause" aria-hidden="true"><use href="#i-pause"/></svg><svg class="ico-play" aria-hidden="true"><use href="#i-play"/></svg></button>
+          <button class="gal-btn" type="button" data-go="1" aria-label="התעודה הבאה"><svg aria-hidden="true"><use href="#i-chev-l"/></svg></button>
+        </div>
+      </div>
+      <ul class="gal-track" tabindex="0" aria-label="תעודות, ניתן לגלול לצדדים">
+        <li class="gal-slide" role="group" aria-roledescription="שקופית" aria-label="1 מתוך 4"><a href="assets/documents/extinguisher-maintainer-certificate.webp" target="_blank" rel="noopener">
           <span class="sheet"><img src="assets/documents/extinguisher-maintainer-certificate-thumb.webp" width="520" height="736" alt="" loading="lazy"></span>
           <span class="cap"><b>מתחזק מטפים מוסמך</b>לפי ת״י 129 חלק 1, מטעם נציבות כבאות והצלה</span>
         </a></li>
-        <li><a href="assets/documents/fire-safety-officer-course.webp" target="_blank" rel="noopener">
+        <li class="gal-slide" role="group" aria-roledescription="שקופית" aria-label="2 מתוך 4"><a href="assets/documents/fire-safety-officer-course.webp" target="_blank" rel="noopener">
           <span class="sheet"><img src="assets/documents/fire-safety-officer-course-thumb.webp" width="520" height="735" alt="" loading="lazy"></span>
           <span class="cap"><b>ממונה בטיחות אש במוסדות ובמפעלים</b>מכון התקנים הישראלי, מרכז ההדרכה</span>
         </a></li>
+        <li class="gal-slide" role="group" aria-roledescription="שקופית" aria-label="3 מתוך 4"><a href="assets/documents/water-systems-course-certificate.webp" target="_blank" rel="noopener">
+          <span class="sheet"><img src="assets/documents/water-systems-course-certificate-thumb.webp" width="520" height="735" alt="" loading="lazy"></span>
+          <span class="cap"><b>תחזוקת מערכות כיבוי אש במים</b>לפי ת״י 1928 (NFPA 25), מכון התקנים הישראלי</span>
+        </a></li>
+        <li class="gal-slide" role="group" aria-roledescription="שקופית" aria-label="4 מתוך 4"><a href="assets/documents/water-systems-course-letter.webp" target="_blank" rel="noopener">
+          <span class="sheet"><img src="assets/documents/water-systems-course-letter-thumb.webp" width="520" height="735" alt="" loading="lazy"></span>
+          <span class="cap"><b>אישור השתתפות בקורס</b>תחזוקת מערכות כיבוי אש במים, 42 שעות לימוד, מכון התקנים הישראלי</span>
+        </a></li>
       </ul>
+      <div class="gal-dots" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
     </div>
   </div>
 </section>

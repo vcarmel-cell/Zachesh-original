@@ -3,9 +3,9 @@
   const month = now.getMonth() + 1;
   const year = now.getFullYear();
 
-  // The hero tag: fill the year row and punch this month + this year.
+  // The hero tag: fill the year row and punch this month + next year (the next inspection).
   const years = document.querySelectorAll('#years span');
-  years.forEach((el, i) => { el.textContent = String(year + i); if (i === 0) el.classList.add('hole'); });
+  years.forEach((el, i) => { el.textContent = String(year + i); if (i === 1) el.classList.add('hole'); });
   const months = document.querySelectorAll('#months span');
   if (months[month - 1]) months[month - 1].classList.add('hole');
 

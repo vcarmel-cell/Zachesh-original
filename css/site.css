@@ -398,12 +398,12 @@ html { scrollbar-color: var(--ink-soft) var(--card); }
 @media (prefers-reduced-motion: reduce) { .gal-track { scroll-behavior: auto; } .gal-play { display: none; } }
 
 /* ---------- promise strip ---------- */
-.promise { background: var(--red-deep); color: #fff; border-top: 1px solid rgba(255,255,255,0.14); padding-block: clamp(2.75rem, 5vw, 3.75rem); }
+.promise { background: var(--ink); color: #fff; padding-block: clamp(2.75rem, 5vw, 3.75rem); }
 .promise-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2rem clamp(1.5rem, 4vw, 3.5rem); }
 .pillar { border-top: 3px solid var(--tag); padding-top: 1.1rem; display: grid; grid-template-columns: auto 1fr; column-gap: 0.75rem; align-items: center; }
 .pillar svg { width: 2rem; height: 2rem; color: var(--tag); }
 .pillar h2 { font: 700 clamp(2.1rem, 3.4vw, 2.7rem)/1 var(--display); color: #fff; }
-.pillar p { grid-column: 1 / -1; margin-top: 0.6rem; color: #f6e3e3; font-size: 1.02rem; }
+.pillar p { grid-column: 1 / -1; margin-top: 0.6rem; color: #d8d4cb; font-size: 1.02rem; }
 @media (max-width: 860px) { .promise-grid { grid-template-columns: 1fr; gap: 1.75rem; } }
 
 .log-note { margin-top: 2.5rem; max-width: 48rem; padding: 1.25rem 1.5rem; background: var(--card); border: 1.5px solid var(--ink); box-shadow: 6px 6px 0 var(--ink); }

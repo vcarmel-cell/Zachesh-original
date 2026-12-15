@@ -573,3 +573,8 @@ html { scrollbar-color: var(--ink-soft) var(--card); }
   .hero { padding-top: calc(min(100vw - 2.5rem, 34rem) * 0.333 + 3.5rem); }
   .site-head .brand-logo { width: 100%; height: auto; }
 }
+/* phones: the headline sits on exactly two lines */
+@media (max-width: 600px) {
+  .hero h1 { max-width: none; font-size: min(17vw, 5.4rem); }
+  .hero h1 .l1, .hero h1 em { display: block; white-space: nowrap; }
+}

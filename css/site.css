@@ -571,3 +571,15 @@ html { scrollbar-color: var(--ink-soft) var(--card); }
   .head-call { padding-inline: 0.9rem; }
   .head-call .num { display: none; }
 }
+
+/* contact list */
+.close-grid { align-items: center; }
+.close-list { list-style: none; margin: 0; padding: 0; border-top: 2px solid rgba(255,255,255,0.55); }
+.close-list li { border-bottom: 2px solid rgba(255,255,255,0.55); }
+.close-list a { display: flex; align-items: center; gap: 1rem; padding-block: 1rem; color: #fff; text-decoration: none; }
+.close-list svg { flex: none; width: 2.6rem; height: 2.6rem; padding: 0.55rem; background: var(--tag); color: var(--ink); }
+.close-list small { display: block; font-size: 0.95rem; font-weight: 700; color: #f6e3e3; }
+.close-list b { display: block; font: 700 clamp(2rem, 3.6vw, 2.6rem)/1 var(--display); color: var(--tag); }
+.close-list b.mail { font: 700 clamp(1.15rem, 2vw, 1.4rem)/1.2 var(--body); color: #fff; }
+.close-list a:hover b, .close-list a:focus-visible b { text-decoration: underline; text-decoration-thickness: 2px; }
+.close-list b.num { text-align: right; }

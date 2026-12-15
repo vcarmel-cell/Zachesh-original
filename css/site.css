@@ -517,29 +517,12 @@ html { scrollbar-color: var(--ink-soft) var(--card); }
 @media (max-width: 860px) { .close-grid { grid-template-columns: 1fr; } }
 
 /* ---------- footer ---------- */
-.site-foot { background: var(--ink); color: #d8d4cb; padding-block: 2.5rem 6.5rem; font-size: 0.95rem; }
+.site-foot { background: var(--ink); color: #d8d4cb; padding-block: 2.5rem; font-size: 0.95rem; }
 .site-foot .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1.25rem 2rem; align-items: center; }
 .site-foot nav ul { display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; list-style: none; margin: 0; padding: 0; }
 .site-foot a { color: #fff; }
 .site-foot .brand b { font-size: 2rem; color: #fff; }
 @media (min-width: 861px) { .site-foot { padding-bottom: 2.5rem; } }
-
-/* ---------- phone action bar ---------- */
-.dock {
-  position: fixed; inset-inline: 0; bottom: 0; z-index: 20;
-  display: none; grid-template-columns: 1fr 1fr;
-  border-top: 2px solid var(--ink);
-  padding-bottom: env(safe-area-inset-bottom);
-  background: var(--ink);
-}
-.dock a {
-  display: flex; align-items: center; justify-content: center; gap: 0.5rem;
-  min-height: 3.6rem; font-weight: 800; font-size: 1.1rem; text-decoration: none;
-}
-.dock a svg { width: 1.35rem; height: 1.35rem; }
-.dock a:first-child { background: var(--tag); color: var(--ink); }
-.dock a:last-child { background: var(--card); color: var(--ink); border-inline-start: 2px solid var(--ink); }
-@media (max-width: 860px) { .dock { display: grid; } }
 
 /* ---------- legal pages ---------- */
 .legal-head { background: var(--red); color: #fff; }

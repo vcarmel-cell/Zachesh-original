@@ -566,3 +566,10 @@ html { scrollbar-color: var(--ink-soft) var(--card); }
 .close-list b.mail { font: 700 clamp(1.15rem, 2vw, 1.4rem)/1.2 var(--body); color: #fff; }
 .close-list a:hover b, .close-list a:focus-visible b { text-decoration: underline; text-decoration-thickness: 2px; }
 .close-list b.num { text-align: right; }
+/* phones: the logo spans the full header width, no call button */
+@media (max-width: 860px) {
+  .site-head .site-nav { display: none; }
+  .site-head .brand { display: block; width: 100%; max-width: 34rem; margin-inline: auto; padding: 0.5rem 0.75rem; }
+  .hero { padding-top: calc(min(100vw - 2.5rem, 34rem) * 0.333 + 3.5rem); }
+  .site-head .brand-logo { width: 100%; height: auto; }
+}

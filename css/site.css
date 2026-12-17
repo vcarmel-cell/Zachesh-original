@@ -548,7 +548,7 @@ html { scrollbar-color: var(--ink-soft) var(--card); }
   .site-head .brand-logo { width: 100%; height: auto; }
 }
 /* phones: the headline sits on exactly two lines */
-@media (max-width: 600px) {
-  .hero h1 { max-width: none; font-size: min(17vw, 5.4rem); }
-  .hero h1 .l1, .hero h1 em { display: block; white-space: nowrap; }
-}
+.hero h1 { max-width: none; }
+.hero h1 .l1, .hero h1 em { display: block; white-space: nowrap; }
+@media (min-width: 901px) { .hero h1 { font-size: clamp(3.4rem, 5.6vw, 6rem); } }
+@media (max-width: 600px) { .hero h1 { font-size: min(17vw, 5.4rem); } }

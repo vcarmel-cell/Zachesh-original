@@ -13,7 +13,7 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preload" href="assets/fonts/karantina-700-hebrew.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/assistant-hebrew.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="css/site.css?v=202612151509">
+<link rel="stylesheet" href="css/site.css?v=202612171456">
 </head>
 <body>
 
@@ -35,10 +35,6 @@
     <symbol id="i-flip" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
       <path d="M4 12a8 8 0 0 1 13.7-5.6M20 12a8 8 0 0 1-13.7 5.6M18 2.8v3.9h-3.9M6 21.2v-3.9h3.9"/>
     </symbol>
-    <symbol id="i-chev-r" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square"><path d="M9 5l7 7-7 7"/></symbol>
-    <symbol id="i-chev-l" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square"><path d="M15 5l-7 7 7 7"/></symbol>
-    <symbol id="i-pause" viewBox="0 0 24 24" fill="currentColor"><rect x="6.5" y="5" width="4" height="14"/><rect x="13.5" y="5" width="4" height="14"/></symbol>
-    <symbol id="i-play" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l12-7.5z"/></symbol>
     <symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
       <circle cx="12" cy="12" r="8.5"/><path d="M12 7v5.2l3.4 2"/>
     </symbol>
@@ -187,7 +183,7 @@
 <section class="band band--tag" id="services" aria-labelledby="services-title">
   <div class="wrap">
     <div class="band-head">
-      <h2 id="services-title">שירותי החברה</h2>
+      <h2 id="services-title" class="sec-title">שירותי החברה</h2>
       <p class="lead-bold">צח אש מעניקה מעטפת שירות מקיפה בתחום בטיחות האש, בהתאם לדרישות התקינה ולצרכים הייחודיים של כל לקוח.</p>
     </div>
     <div class="log" role="list">
@@ -207,49 +203,50 @@
 </section>
 
 <section class="band" id="certs" aria-labelledby="certs-title">
-  <div class="wrap cert">
-    <div class="cert-copy">
-      <h2 id="certs-title">אישורים לכבאות ולחברות הביטוח</h2>
-      <p>לאחר השלמת הביקורות והבדיקות, מועברים ללקוחותינו האישורים הרלוונטיים בהתאם לסוג הבדיקה, לשירות שבוצע ולדרישות רשות הכבאות וההצלה וחברות הביטוח.</p>
-      <p><a href="#contact">לקבלת מידע נוסף ולתיאום ביקורת, ניתן לפנות למשרדנו.</a></p>
-      <ul class="cert-reach">
-        <li>36 שנה<small>בתחום בטיחות האש</small></li>
-        <li>כבאות והצלה<small>הרשאה לביקורת מטפים</small></li>
-        <li>מעבדה מוסמכת<small>מטעם מכון התקנים</small></li>
-      </ul>
-    </div>
-    <div class="cert-docs gal" role="region" aria-roledescription="גלריה" aria-labelledby="docs-title">
-      <div class="gal-head">
-        <h3 class="cert-docs-title" id="docs-title">תעודות ואישורים</h3>
-        <div class="gal-ctrl">
-          <button class="gal-btn" type="button" data-go="-1" aria-label="התעודה הקודמת"><svg aria-hidden="true"><use href="#i-chev-r"/></svg></button>
-          <button class="gal-btn gal-play" type="button" aria-label="עצירת הגלילה האוטומטית" aria-pressed="false"><svg class="ico-pause" aria-hidden="true"><use href="#i-pause"/></svg><svg class="ico-play" aria-hidden="true"><use href="#i-play"/></svg></button>
-          <button class="gal-btn" type="button" data-go="1" aria-label="התעודה הבאה"><svg aria-hidden="true"><use href="#i-chev-l"/></svg></button>
-        </div>
+  <div class="wrap">
+    <div class="band-head">
+      <h2 id="certs-title" class="sec-title">אישורים לכבאות ולחברות הביטוח</h2>
+      <div>
+        <p>לאחר השלמת הביקורות והבדיקות, מועברים ללקוחותינו האישורים הרלוונטיים בהתאם לסוג הבדיקה, לשירות שבוצע ולדרישות רשות הכבאות וההצלה וחברות הביטוח.</p>
+        <p class="cert-more"><a href="#contact">לקבלת מידע נוסף ולתיאום ביקורת, ניתן לפנות למשרדנו.</a></p>
       </div>
-      <ul class="gal-track" tabindex="0" aria-label="תעודות, ניתן לגלול לצדדים">
-        <li class="gal-slide" role="group" aria-roledescription="שקופית" aria-label="1 מתוך 5"><a href="assets/documents/annual-inspector-authorization.pdf" target="_blank" rel="noopener">
+    </div>
+    <ul class="cert-reach">
+      <li>36 שנה<small>בתחום בטיחות האש</small></li>
+      <li>כבאות והצלה<small>הרשאה לביקורת מטפים</small></li>
+      <li>מעבדה מוסמכת<small>מטעם מכון התקנים</small></li>
+    </ul>
+    <div class="doc-groups">
+      <div class="doc-group doc-group--auth">
+        <h3 class="doc-title" id="auth-title">הרשאות ואישורים</h3>
+        <ul class="docs" aria-labelledby="auth-title">
+        <li><a href="assets/documents/annual-inspector-authorization.pdf" target="_blank" rel="noopener">
           <span class="sheet"><img src="assets/documents/annual-inspector-authorization.webp" width="520" height="735" alt="" loading="lazy"></span>
           <span class="cap"><b>הרשאה לביקורת שנתית למטפים</b>הרשאה אישית מטעם כבאות והצלה לישראל, לפי ת״י 129 חלק 1</span>
         </a></li>
-        <li class="gal-slide" role="group" aria-roledescription="שקופית" aria-label="2 מתוך 5"><a href="assets/documents/deikan-lab-letter-2027.pdf" target="_blank" rel="noopener">
+        <li><a href="assets/documents/deikan-lab-letter-2027.pdf" target="_blank" rel="noopener">
           <span class="sheet"><img src="assets/documents/deikan-lab-letter-2027.webp" width="520" height="713" alt="" loading="lazy"></span>
           <span class="cap"><b>תחזוקה במעבדה מוסמכת</b>אישור מעבדת הדייקן, המוסמכת על ידי מכון התקנים הישראלי</span>
         </a></li>
-        <li class="gal-slide" role="group" aria-roledescription="שקופית" aria-label="3 מתוך 5"><a href="assets/documents/form-2-extinguisher-maintenance.pdf" target="_blank" rel="noopener">
-          <span class="sheet"><img src="assets/documents/form-2-extinguisher-maintenance.webp" width="520" height="735" alt="" loading="lazy"></span>
-          <span class="cap"><b>טופס 2: אישור תקינות מטפים</b>תחזוקת מטפים מיטלטלים לפי ת״י 129 חלק 1, רישוי עסקים</span>
-        </a></li>
-        <li class="gal-slide" role="group" aria-roledescription="שקופית" aria-label="4 מתוך 5"><a href="assets/documents/form-1-hose-reel-equipment.pdf" target="_blank" rel="noopener">
+        </ul>
+      </div>
+      <div class="doc-group doc-group--forms">
+        <h3 class="doc-title" id="forms-title">טפסי אישור תקינות</h3>
+        <ul class="docs" aria-labelledby="forms-title">
+        <li><a href="assets/documents/form-1-hose-reel-equipment.pdf" target="_blank" rel="noopener">
           <span class="sheet"><img src="assets/documents/form-1-hose-reel-equipment.webp" width="520" height="735" alt="" loading="lazy"></span>
-          <span class="cap"><b>טופס 1: אישור תקינות גלגלונים וזרנוקים</b>לפי ת״י 2206 חלק 2 ות״י 365 חלק 3, רישוי עסקים</span>
+          <span class="cap"><b>טופס 1: גלגלונים וזרנוקים</b>לפי ת״י 2206 חלק 2 ות״י 365 חלק 3, רישוי עסקים</span>
         </a></li>
-        <li class="gal-slide" role="group" aria-roledescription="שקופית" aria-label="5 מתוך 5"><a href="assets/documents/form-14-staff-training.pdf" target="_blank" rel="noopener">
+        <li><a href="assets/documents/form-2-extinguisher-maintenance.pdf" target="_blank" rel="noopener">
+          <span class="sheet"><img src="assets/documents/form-2-extinguisher-maintenance.webp" width="520" height="735" alt="" loading="lazy"></span>
+          <span class="cap"><b>טופס 2: תקינות מטפים</b>תחזוקת מטפים מיטלטלים לפי ת״י 129 חלק 1, רישוי עסקים</span>
+        </a></li>
+        <li><a href="assets/documents/form-14-staff-training.pdf" target="_blank" rel="noopener">
           <span class="sheet"><img src="assets/documents/form-14-staff-training.webp" width="520" height="735" alt="" loading="lazy"></span>
-          <span class="cap"><b>טופס 14: אישור ביצוע הדרכת עובדים</b>רישוי עסקים, כבאות והצלה לישראל</span>
+          <span class="cap"><b>טופס 14: הדרכת עובדים</b>אישור ביצוע הדרכה, רישוי עסקים, כבאות והצלה לישראל</span>
         </a></li>
-      </ul>
-      <div class="gal-dots" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
+        </ul>
+      </div>
     </div>
   </div>
 </section>
@@ -257,7 +254,7 @@
 <section class="band band--rack" id="equipment" aria-labelledby="equipment-title">
   <div class="wrap">
     <div class="band-head">
-      <h2 id="equipment-title">קטלוג ציוד</h2>
+      <h2 id="equipment-title" class="sec-title">קטלוג הציוד</h2>
       <p class="lead-bold">צח אש מציעה מגוון מוצרים ואביזרים בתחום גילוי וכיבוי אש, המותאמים לשימוש במגזר הפרטי והעסקי. לחצו על תווית כדי לראות את הדגמים והמידות.</p>
     </div>
     <ul class="rack">
@@ -309,7 +306,7 @@
 <section class="band about" id="about" aria-labelledby="about-title">
   <div class="wrap about-grid">
     <div class="about-copy">
-      <h2 id="about-title">אודות צח אש</h2>
+      <h2 id="about-title" class="sec-title">אודות צח אש</h2>
       <p>חברת צח אש נוסדה לפני 36 שנים על ידי צחי בן שמעון ומתמחה במתן פתרונות בתחום בטיחות האש, מערכות גילוי וכיבוי אש, אספקת ציוד, שירות ותחזוקה, הן למגזר הפרטי והן למגזר העסקי.</p>
       <p>לאורך שנות פעילותה צברה החברה ידע וניסיון מקצועי רב, תוך התפתחות מתמדת והתאמה לדרישות התקינה, לחידושים הטכנולוגיים ולצרכים המשתנים של לקוחותיה.</p>
       <p>צחי בן שמעון, מייסד החברה ובעליה, מביא עמו ידע מקצועי מעמיק, יסודיות ומעורבות אישית בפעילות החברה. לאורך השנים ביסס את דרכה על ערכים של מקצועיות, אמינות, אחריות, שירות אישי והקפדה על איכות העבודה עד לפרטים הקטנים.</p>
@@ -356,6 +353,6 @@
   </div>
 </footer>
 
-<script src="js/site.js?v=202612151509" defer></script>
+<script src="js/site.js?v=202612171456" defer></script>
 </body>
 </html>

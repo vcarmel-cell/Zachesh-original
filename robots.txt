@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /assets/documents/
+
+Sitemap: https://zachesh.co.il/sitemap.xml

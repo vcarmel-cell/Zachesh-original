@@ -20,16 +20,36 @@
   "@type": "LocalBusiness",
   "@id": "https://zachesh.co.il/#business",
   "name": "צח אש",
-  "alternateName": ["Zach Esh", "צח אש ציוד לגילוי וכיבוי אש"],
+  "alternateName": [
+    "Zach Esh",
+    "צח אש ציוד לגילוי וכיבוי אש"
+  ],
   "description": "אספקת ציוד, ביקורות שנתיות, שירות ותחזוקת מערכות גילוי וכיבוי אש ללקוחות פרטיים ועסקיים.",
   "url": "https://zachesh.co.il/",
   "logo": "https://zachesh.co.il/assets/zach-esh-full-logo.webp",
   "image": "https://zachesh.co.il/assets/zach-esh-full-logo.webp",
   "telephone": "+972-9-9561462",
   "email": "lavi@zachesh.co.il",
-  "founder": {"@type": "Person", "name": "צחי בן שמעון"},
-  "areaServed": "IL",
-  "knowsAbout": ["כיבוי אש", "גילוי אש", "מטפים", "ביקורת שנתית למטפים", "ספרינקלרים"]
+  "founder": {
+    "@type": "Person",
+    "name": "צחי בן שמעון"
+  },
+  "areaServed": {
+    "@type": "Country",
+    "name": "ישראל"
+  },
+  "knowsAbout": [
+    "כיבוי אש",
+    "גילוי אש",
+    "מטפים",
+    "ביקורת שנתית למטפים",
+    "ספרינקלרים"
+  ],
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "הרצליה",
+    "addressCountry": "IL"
+  }
 }
 </script>
 <link rel="icon" href="favicon.ico" sizes="48x48">
@@ -38,7 +58,7 @@
 <link rel="manifest" href="site.webmanifest">
 <link rel="preload" href="assets/fonts/karantina-700-hebrew.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/assistant-hebrew.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="css/site.css?v=202612171519">
+<link rel="stylesheet" href="css/site.css?v=202612211336">
 </head>
 <body>
 
@@ -60,6 +80,8 @@
     <symbol id="i-flip" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
       <path d="M4 12a8 8 0 0 1 13.7-5.6M20 12a8 8 0 0 1-13.7 5.6M18 2.8v3.9h-3.9M6 21.2v-3.9h3.9"/>
     </symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+    <symbol id="i-truck" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6h12v10H2zM14 9h4l4 4v3h-8z"/><circle cx="6" cy="18" r="2"/><circle cx="18" cy="18" r="2"/></symbol>
     <symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
       <circle cx="12" cy="12" r="8.5"/><path d="M12 7v5.2l3.4 2"/>
     </symbol>
@@ -151,6 +173,10 @@
         <a class="btn btn--light" href="https://wa.me/972546525789?text=%D7%A9%D7%9C%D7%95%D7%9D%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%99%D7%99%D7%A2%D7%95%D7%A5%20%D7%91%D7%A0%D7%95%D7%A9%D7%90%20%D7%A6%D7%99%D7%95%D7%93%20%D7%9B%D7%99%D7%91%D7%95%D7%99%20%D7%90%D7%A9" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg>שלחו וואטסאפ</a>
       </div>
       <p class="hero-note"><svg aria-hidden="true"><use href="#i-clock"/></svg>זמינים בטלפון ובוואטסאפ, עם מענה מהיר</p>
+      <ul class="hero-reach">
+        <li><svg aria-hidden="true"><use href="#i-pin"/></svg>משרדי החברה בהרצליה</li>
+        <li><svg aria-hidden="true"><use href="#i-truck"/></svg>שירות בפריסה ארצית</li>
+      </ul>
     </div>
 
     <div class="hanger" aria-hidden="true">
@@ -376,6 +402,6 @@
   </div>
 </footer>
 
-<script src="js/site.js?v=202612171519" defer></script>
+<script src="js/site.js?v=202612211336" defer></script>
 </body>
 </html>
